@@ -16,7 +16,7 @@ document.querySelectorAll('[data-tabs]').forEach((box) => {
   show(0);
 });
 
-// Contact form. Without this script the form still posts to FormSubmit.
+// Contact form, delivered by a Google Apps Script in the owner's account.
 document.querySelectorAll('form[data-mail]').forEach((form) => {
   const status = form.querySelector('.status'), btn = form.querySelector('button');
   form.addEventListener('submit', async (e) => {
@@ -25,7 +25,7 @@ document.querySelectorAll('form[data-mail]').forEach((form) => {
     status.className = 'status wide';
     status.textContent = 'Sending your message.';
     try {
-      const r = await fetch('https://formsubmit.co/ajax/' + form.dataset.mail, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: AbortSignal.timeout(12000) });
+      const r = await fetch(form.action, { method: 'POST', body: new URLSearchParams(new FormData(form)), signal: AbortSignal.timeout(20000) });
       const j = await r.json();
       if (!r.ok || String(j.success) !== 'true') throw new Error(j.message);
       status.classList.add('ok');
