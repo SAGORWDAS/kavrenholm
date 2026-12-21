@@ -25,17 +25,20 @@ document.querySelectorAll('form[data-mail]').forEach((form) => {
     status.className = 'status wide';
     status.textContent = 'Sending your message.';
     try {
-      const r = await fetch('https://formsubmit.co/ajax/' + form.dataset.mail, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: AbortSignal.timeout(20000) });
+      const r = await fetch('https://formsubmit.co/ajax/' + form.dataset.mail, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: AbortSignal.timeout(12000) });
       const j = await r.json();
       if (!r.ok || String(j.success) !== 'true') throw new Error(j.message);
       status.classList.add('ok');
       status.textContent = 'Thank you. Your message is sent and I will reply by email.';
       form.reset();
-    } catch (err) {
+    } catch {
+      // Never lose a message: offer the same text as a ready-made email.
+      const d = new FormData(form);
+      const link = document.createElement('a');
+      link.href = 'mailto:' + form.dataset.mail + '?subject=' + encodeURIComponent(d.get('service')) + '&body=' + encodeURIComponent(d.get('message') + '\n\n' + d.get('name') + '\n' + d.get('email'));
+      link.textContent = 'Send it by email instead';
       status.classList.add('bad');
-      status.textContent = err.name === 'TimeoutError'
-        ? 'This is slow today. Your message has probably arrived. If you do not hear back, please email ' + form.dataset.mail + '.'
-        : 'Your message was not sent. Please email ' + form.dataset.mail + ' instead.';
+      status.replaceChildren('The form could not confirm your message. ', link, ' or write to ' + form.dataset.mail + '.');
     }
     btn.disabled = false;
   });
