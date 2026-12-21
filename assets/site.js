@@ -25,7 +25,7 @@ document.querySelectorAll('form[data-mail]').forEach((form) => {
     status.className = 'status wide';
     status.textContent = 'Sending your message.';
     try {
-      const r = await fetch('https://formsubmit.co/ajax/' + form.dataset.mail, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+      const r = await fetch('https://formsubmit.co/ajax/' + form.dataset.mail, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: AbortSignal.timeout(20000) });
       const j = await r.json();
       if (!r.ok || String(j.success) !== 'true') throw new Error(j.message);
       status.classList.add('ok');
@@ -33,7 +33,7 @@ document.querySelectorAll('form[data-mail]').forEach((form) => {
       form.reset();
     } catch {
       status.classList.add('bad');
-      status.textContent = 'Your message was not sent. Please email ' + form.dataset.mail + ' instead.';
+      status.textContent = 'I could not confirm that your message was sent. Please email ' + form.dataset.mail + ' instead.';
     }
     btn.disabled = false;
   });
