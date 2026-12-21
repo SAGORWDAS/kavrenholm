@@ -31,9 +31,11 @@ document.querySelectorAll('form[data-mail]').forEach((form) => {
       status.classList.add('ok');
       status.textContent = 'Thank you. Your message is sent and I will reply by email.';
       form.reset();
-    } catch {
+    } catch (err) {
       status.classList.add('bad');
-      status.textContent = 'I could not confirm that your message was sent. Please email ' + form.dataset.mail + ' instead.';
+      status.textContent = err.name === 'TimeoutError'
+        ? 'This is slow today. Your message has probably arrived. If you do not hear back, please email ' + form.dataset.mail + '.'
+        : 'Your message was not sent. Please email ' + form.dataset.mail + ' instead.';
     }
     btn.disabled = false;
   });
