@@ -37,7 +37,7 @@ document.querySelectorAll('form[data-mail]').forEach((form) => {
       const j = await r.json();
       if (!r.ok || String(j.success) !== 'true') throw new Error(j.message);
       status.classList.add('ok');
-      status.textContent = 'Thank you. Your message is sent and I will reply by email.';
+      status.textContent = 'Thank you. Your message is sent. You will get a reply by email.';
       form.reset();
     } catch {
       // Never lose a message: offer the same text as a ready-made email.
