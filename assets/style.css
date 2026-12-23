@@ -174,12 +174,14 @@ form { position: relative; display: grid; grid-template-columns: repeat(2, minma
 .status { min-height: 1lh; }
 .status.ok, .status.bad { padding: var(--space-md); background: var(--color-sheet); color: var(--color-ink); font-weight: 600; }
 
-footer { border-top: 1px solid var(--color-wine-2); padding-block: var(--space-2xl); }
-.foot { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); }
-.foot p { margin-top: var(--space-sm); }
-.foot ul { list-style: none; margin: 0; padding: 0; columns: 2; }
-.foot li a { display: inline-flex; align-items: center; min-height: 44px; }
-.foot .credits { grid-column: 1 / -1; font-size: var(--text-xs); color: var(--color-on-wine-2); }
+footer { border-top: 1px solid var(--color-wine-2); padding-block: var(--space-2xl) var(--space-xl); }
+.foot { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); gap: var(--space-2xl); }
+.foot > div:first-child p { margin-top: var(--space-sm); font-size: var(--text-lead); max-width: 18em; text-wrap: balance; }
+.foot h2 { margin-bottom: var(--space-xs); font: 650 var(--text-md)/1.5 var(--font-body); letter-spacing: 0; color: var(--color-accent); }
+.foot ul { list-style: none; margin: 0; padding: 0; }
+.foot li a, .foot__contact a { display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: transparent; }
+.foot li a:hover, .foot__contact a:hover { text-decoration-color: var(--color-accent); }
+.foot__end { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-xs) var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-wine-2); font-size: var(--text-xs); color: var(--color-on-wine-2); }
 
 /* Service pages */
 .hero--svc { padding-bottom: 0; }
@@ -253,3 +255,4 @@ footer { border-top: 1px solid var(--color-wine-2); padding-block: var(--space-2
 }
 @media (max-width: 24rem) { .top__in .brand { font-size: 1.125rem; gap: var(--space-xs); } .top .mark { width: 26px; height: 26px; } .top .top__mail, .top__menu { padding-inline: var(--space-sm); font-size: var(--text-sm); } }
 @media (max-width: 22rem) { .top .mark { display: none; } }
+@media (min-width: 34rem) and (max-width: 60rem) { .foot { grid-template-columns: repeat(2, minmax(0, 1fr)); } .foot > div:first-child { grid-column: 1 / -1; } }
