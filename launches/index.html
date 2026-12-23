@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kavrenholm Launches: new local business websites</title>
+<meta name="description" content="A public list of local service businesses that just launched a website. Find your listing, claim it for free, or ask for it to be removed.">
+<link rel="canonical" href="https://kavrenholm.cv/launches/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@600..800&amp;family=Hanken+Grotesk:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=6">
+<style>
+.lx { padding-block: var(--space-2xl) var(--section-gap-s); }
+.lx h1 { font-size: var(--text-display-s); max-width: 16em; }
+.lx__find { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--space-md); margin-top: var(--space-xl); max-width: 760px; }
+.lx__find label { display: grid; gap: var(--space-2xs); font-size: var(--text-sm); font-weight: 600; }
+.lx__find input, .lx__find select { min-height: 48px; padding: 0 var(--space-sm); border: 1px solid var(--color-muted); border-radius: var(--radius-card); background: var(--color-sheet); color: var(--color-ink); font-weight: 400; font-size: var(--text-md); width: 100%; }
+.lx__note { margin-top: var(--space-lg); color: var(--color-muted); }
+.lx__list { list-style: none; margin: var(--space-md) 0 0; padding: 0; border-top: 2px solid var(--color-wine); }
+.lx__list a { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.2fr) minmax(0, 1.2fr) 8em 7em; gap: var(--space-md); align-items: baseline; padding: var(--space-md) var(--space-xs); border-bottom: 1px solid var(--color-rule); text-decoration: none; }
+.lx__list a:hover { background: var(--color-paper-2); }
+.lx__list strong, .lx__list small { display: block; overflow-wrap: anywhere; }
+.lx__list small { color: var(--color-muted); font-size: var(--text-sm); }
+.lx__state { font-size: var(--text-sm); font-weight: 600; }
+.lx__state.is-open { justify-self: start; padding: 0 var(--space-xs); background: var(--color-accent); color: var(--color-accent-ink); }
+.lx__card { margin-top: var(--space-xl); max-width: 760px; border: 1px solid var(--color-rule); border-top: 2px solid var(--color-wine); background: var(--color-sheet); padding: var(--space-lg); }
+.lx__card dl { display: grid; grid-template-columns: 8em minmax(0, 1fr); gap: var(--space-xs) var(--space-md); margin: 0; }
+.lx__card dt { color: var(--color-muted); }
+.lx__card dd { margin: 0; overflow-wrap: anywhere; }
+.lx__help { margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); display: grid; gap: var(--space-sm); }
+.lx__help h2 { font-size: var(--text-title); }
+@media (max-width: 48rem) {
+  .lx__find { grid-template-columns: minmax(0, 1fr); }
+  .lx__list a { grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2xs) var(--space-md); }
+  .lx__list a > :first-child { grid-column: 1 / -1; }
+  .lx__list .lx__seen { display: none; }
+  .lx__card dl { grid-template-columns: minmax(0, 1fr); gap: 0; } .lx__card dd { margin-bottom: var(--space-sm); }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="container top__in">
+<a class="brand" href="../"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><span>Kavrenholm</span></a>
+<a class="btn top__mail" href="mailto:team.kavrenholm@gmail.com">Contact</a>
+</div></header>
+<main id="main" class="lx"><div class="container">
+<div id="list">
+<h1>Local businesses that just launched a website</h1>
+<p class="lead">Is one of these yours? Claiming your listing is free.</p>
+<div class="lx__find">
+<label>Search by business or website<input id="q" type="search" autocomplete="off"></label>
+<label>Trade<select id="trade"><option value="">All trades</option></select></label>
+</div>
+<p class="lx__note" id="note" role="status">Loading the list.</p>
+<ul class="lx__list" id="rows" hidden></ul>
+</div>
+<div id="one" hidden>
+<p><a href="./">See all listings</a></p>
+<h1 id="one-name"></h1>
+<div class="lx__card"><dl id="one-facts"></dl>
+<p class="acts" id="one-acts"><a class="btn" id="claim">Claim this listing</a><a class="quiet" id="remove">Remove this listing</a></p></div>
+</div>
+<section class="lx__help"><h2>How this works</h2>
+<p>We watch public lists of newly registered domains and add local service businesses once their website is live. A listing shows the website, business name, trade, area and the day we first saw it.</p>
+<p>To claim or remove a listing, email us from the address shown on your website. We are not your web host or web designer.</p></section>
+</div></main>
+<footer><div class="container foot">
+<div><a class="brand" href="../"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><span>Kavrenholm</span></a></div>
+<div class="foot__contact"><h2>Contact</h2><p><a href="mailto:team.kavrenholm@gmail.com">team.kavrenholm@gmail.com</a></p><p>Dhaka, Bangladesh</p></div>
+</div></footer>
+<script>
+const FEED = 'https://script.google.com/macros/s/AKfycbzBWpCKWWAb_GD1hsJroMgQ66TPtD8PdQ_OLE8PScFSOuHst2WHa1mvwuQf7RIU4uA9PQ/exec';
+const MAIL = 'team.kavrenholm@gmail.com';
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const mail = (word, site) => 'mailto:' + MAIL + '?subject=' + encodeURIComponent(site + ' on Kavrenholm Launches') + '&body=' + encodeURIComponent(word);
+const okSite = s => /^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(s);
+
+function showList(sites) {
+  [...new Set(sites.map(s => s.trade))].sort().forEach(t => $('trade').append(new Option(t, t)));
+  const draw = () => {
+    const q = $('q').value.trim().toLowerCase(), t = $('trade').value;
+    const hits = sites.filter(s => (!t || s.trade === t) && (s.name + ' ' + s.site).toLowerCase().includes(q));
+    $('note').textContent = hits.length ? hits.length + (hits.length === 1 ? ' business' : ' businesses') : 'No business matches. Try fewer letters or another trade.';
+    $('rows').hidden = !hits.length;
+    $('rows').replaceChildren(...hits.map(s => {
+      const a = el('a'), who = el('span');
+      a.href = '?site=' + encodeURIComponent(s.site);
+      who.append(el('strong', s.name), el('small', s.site));
+      a.append(who, el('span', s.trade), el('span', s.area), el('span', day(s.seen), 'lx__seen num'), el('span', s.claimed ? 'Claimed' : 'Unclaimed', 'lx__state' + (s.claimed ? '' : ' is-open')));
+      const li = el('li'); li.append(a); return li;
+    }));
+  };
+  $('q').addEventListener('input', draw); $('trade').addEventListener('change', draw); draw();
+}
+
+function showOne(s) {
+  document.title = s.name + ' on Kavrenholm Launches';
+  $('list').hidden = true; $('one').hidden = false;
+  $('one-name').textContent = s.name;
+  const link = el('a', s.site); link.href = 'https://' + s.site + '/'; link.rel = 'nofollow noopener';
+  [['Website', link], ['Trade', s.trade], ['Area', s.area], ['First seen', day(s.seen)], ['Phone', s.phone], ['About', s.about], ['Listing', s.claimed ? 'Claimed by the owner' : 'Not claimed yet']]
+    .forEach(([k, v]) => { if (!v) return; const d = el('dd'); d.append(v); $('one-facts').append(el('dt', k), d); });
+  $('claim').href = mail('mine', s.site); $('claim').hidden = s.claimed;
+  $('remove').href = mail('remove', s.site);
+}
+
+fetch(FEED).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+  const sites = d.sites.filter(s => okSite(s.site));
+  const want = (new URLSearchParams(location.search).get('site') || '').toLowerCase();
+  const one = want && sites.find(s => s.site === want);
+  if (one) return showOne(one);
+  showList(sites);
+  if (want) $('note').textContent = 'That listing is not here any more. ' + $('note').textContent + ' in the list.';
+}).catch(() => { $('note').textContent = 'The list did not load. Refresh the page, or email ' + MAIL + '.'; });
+</script>
+</body>
+</html>
