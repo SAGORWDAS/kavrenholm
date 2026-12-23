@@ -18,27 +18,28 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@600..800&amp;family=Hanken+Grotesk:wght@400..700&amp;display=swap">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="container top__in">
 <a class="brand" href="../"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><span>Kavrenholm</span></a>
-<nav aria-label="Services"><a href="../auction-catalogs/">Auction catalogs</a><a href="../shopify-migration-checks/">Shopify move checks</a><a href="../supplier-price-files/" aria-current="page">Supplier price files</a><a href="../insurance-certificates/">Insurance certificates</a></nav>
-<a class="top__mail" href="#contact">Contact</a>
+<button class="top__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav id="menu" aria-label="Services"><a href="../auction-catalogs/">Auction catalogs</a><a href="../shopify-migration-checks/">Shopify migration checks</a><a href="../supplier-price-files/" aria-current="page">Supplier price files</a><a href="../insurance-certificates/">Insurance certificates</a></nav>
+<a class="btn top__mail" href="#contact">Contact</a>
 </div></header>
 <main id="main">
-<section class="hero hero--svc"><div class="container shero"><div class="shero__txt"><h1>See what your supplier really changed</h1><p class="lead">New prices matched to your item numbers, with pack sizes checked.</p><p class="acts"><a class="btn" href="#contact">Try it with a small sample</a></p></div><p class="sum sum--hero"><span>$44.90 a case</span><span>16 packs of 250</span><strong>$0.0112 a towel</strong></p></div></section>
-<section class="facts"><div class="container"><dl><div><dt>Price</dt><dd>US$149<span>one supplier file, up to 100 rows</span></dd></div><div><dt>Ready</dt><dd>2 business days<span>after payment and all your files</span></dd></div><div><dt>Try it first</dt><dd>5 rows checked at no cost</dd></div></dl></div></section>
-<section class="example"><div class="container"><div class="example__head"><h2>What you get back</h2><p>A new price file means matching every line, checking pack against case, and finding the real change. One missed unit can cost you margin.</p></div>
+<section class="hero hero--svc"><div class="container shero"><div class="shero__txt"><h1>See what your supplier really changed</h1><p class="lead">New prices matched to your item numbers, with pack sizes checked.</p><p class="acts"><a class="btn" href="#contact">Try it with a small sample</a></p></div><p class="sum sum--hero"><span>Example: paper towels</span><span>$44.90 a case, 16 packs of 250</span><strong>$0.0112 a towel</strong></p></div></section>
+<section class="facts"><div class="container"><dl><div><dt>Price</dt><dd>US$149<span>one supplier file, up to 100 rows</span></dd></div><div><dt>Delivery</dt><dd>2 business days<span>after payment and all your files</span></dd></div><div><dt>Try it first</dt><dd>5 rows checked at no cost</dd></div></dl></div></section>
+<section class="example"><div class="container"><div class="example__head"><h2>What you get back</h2><p>Suppliers sometimes change prices and pack sizes together. I match every line to your items and work out the real change, so you do not sell at the wrong price.</p></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Example table"><table class="sheet"><caption class="visually-hidden">Supplier price files, example data</caption>
 <thead><tr><th scope="col">Your item</th><th scope="col">Description</th><th scope="col">Pack</th><th scope="col">Old case</th><th scope="col">New case</th><th scope="col">Change</th></tr></thead>
 <tbody><tr><td>JS-1042</td><td>Multifold towels, white</td><td>16 x 250</td><td>$42.10</td><td>$44.90</td><td>+6.7%</td></tr>
 <tr><td>JS-2210</td><td>Can liner 40x46, 1.2 mil</td><td>100 a case</td><td>$38.75</td><td>$41.20</td><td>+6.3%</td></tr>
-<tr class="held"><td>JS-2215</td><td>Can liner 40x46, 1.5 mil<span class="why">Held: the supplier left out the pack size</span></td><td>Missing</td><td>$44.00</td><td>$47.60</td><td>+8.2%</td></tr>
+<tr class="held"><td>JS-2215</td><td>Can liner 40x46, 1.5 mil<span class="why">On hold: the supplier left out the pack size</span></td><td>Missing</td><td>$44.00</td><td>$47.60</td><td>+8.2%</td></tr>
 <tr><td>JS-3301</td><td>Nitrile gloves, large</td><td>10 x 100</td><td>$59.00</td><td>$56.50</td><td>-4.2%</td></tr></tbody></table></div>
-<p class="demo__note">Example data. The yellow row is held until you confirm it. <a href="https://docs.google.com/spreadsheets/d/1HhQ4tNW86IqUJGg-3AKX0Ae7qGJ31kPR2G8v1svo5eE/view">Open the example price check</a></p></div></section>
-<section class="lists"><div class="container lists__in"><div class="lists__get"><h2>What is included</h2><ul><li>Every new price matched to your own item number</li><li>Pack and case sizes converted to the same unit</li><li>With your template: a CSV of the cleared rows, ready to upload</li><li>A second sheet with all changes and held rows</li><li>One round of changes</li></ul><p class="who">For janitorial, foodservice, paper and packaging distributors.</p></div><div class="lists__side"><h3>What I need from you</h3><ul><li>The new supplier file, as Excel, CSV or a readable PDF</li><li>Your current cost export</li><li>Your import template, if you have one</li></ul><h3>Where I stop</h3><ul><li>I do not need access to your system</li><li>I never guess a missing pack size</li><li>Your buyer checks the file and uploads it</li></ul></div></div></section>
+<p class="demo__note">Example data. The yellow row is on hold: I ask you about it instead of guessing. <a href="https://docs.google.com/spreadsheets/d/1HhQ4tNW86IqUJGg-3AKX0Ae7qGJ31kPR2G8v1svo5eE/view">Open the example price check</a></p></div></section>
+<section class="lists"><div class="container lists__in"><div class="lists__get"><h2>What is included</h2><ul><li>Every new price matched to your own item number</li><li>Pack and case sizes converted to the same unit</li><li>A CSV of the confirmed rows, ready to upload, if you send your import template</li><li>A second sheet with every change and every row on hold</li><li>One round of changes</li></ul><p class="who">For janitorial, foodservice, paper and packaging distributors.</p></div><div class="lists__side"><h3>What I need from you</h3><ul><li>The new supplier file, as Excel, CSV or a readable PDF</li><li>Your current item list with costs</li><li>Your import template, if you have one</li></ul><h3>What I do not do</h3><ul><li>I do not ask for access to your system</li><li>I do not guess a missing pack size</li><li>I do not upload the file. Your buyer checks it first</li></ul></div></div></section>
 <section class="contact" id="contact"><div class="container contact__grid">
 <div><h2>Try it with a small sample</h2>
 <p class="lead">5 rows checked at no cost, so you can judge the work first.</p>
@@ -55,9 +56,9 @@
 </main>
 <footer><div class="container foot">
 <div><a class="brand" href="../"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><span>Kavrenholm</span></a><p>Run by Sagor Das in Dhaka, Bangladesh.</p><p><a href="mailto:team.kavrenholm@gmail.com">team.kavrenholm@gmail.com</a></p></div>
-<ul><li><a href="../auction-catalogs/">Auction catalogs</a></li><li><a href="../shopify-migration-checks/">Shopify move checks</a></li><li><a href="../supplier-price-files/">Supplier price files</a></li><li><a href="../insurance-certificates/">Insurance certificates</a></li></ul>
+<ul><li><a href="../auction-catalogs/">Auction catalogs</a></li><li><a href="../shopify-migration-checks/">Shopify migration checks</a></li><li><a href="../supplier-price-files/">Supplier price files</a></li><li><a href="../insurance-certificates/">Insurance certificates</a></li></ul>
 
 </div></footer>
-<script src="../assets/site.js?v=4" defer></script>
+<script src="../assets/site.js?v=5" defer></script>
 </body>
 </html>

@@ -1,3 +1,11 @@
+// Header menu on small screens
+const menuBtn = document.querySelector('.top__menu'), menu = document.querySelector('#menu');
+if (menuBtn && menu) {
+  const toggle = (open) => { menu.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', open); menuBtn.textContent = open ? 'Close' : 'Menu'; };
+  menuBtn.addEventListener('click', () => toggle(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('open')) { toggle(false); menuBtn.focus(); } });
+}
+
 // Example tabs. Without this script every example stays visible.
 document.querySelectorAll('[data-tabs]').forEach((box) => {
   const tabs = [...box.querySelectorAll('[role=tab]')], panels = [...box.querySelectorAll('[role=tabpanel]')];

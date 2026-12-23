@@ -18,27 +18,28 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@600..800&amp;family=Hanken+Grotesk:wght@400..700&amp;display=swap">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="container top__in">
 <a class="brand" href="../"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><span>Kavrenholm</span></a>
-<nav aria-label="Services"><a href="../auction-catalogs/">Auction catalogs</a><a href="../shopify-migration-checks/" aria-current="page">Shopify move checks</a><a href="../supplier-price-files/">Supplier price files</a><a href="../insurance-certificates/">Insurance certificates</a></nav>
-<a class="top__mail" href="#contact">Contact</a>
+<button class="top__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav id="menu" aria-label="Services"><a href="../auction-catalogs/">Auction catalogs</a><a href="../shopify-migration-checks/" aria-current="page">Shopify migration checks</a><a href="../supplier-price-files/">Supplier price files</a><a href="../insurance-certificates/">Insurance certificates</a></nav>
+<a class="btn top__mail" href="#contact">Contact</a>
 </div></header>
 <main id="main">
-<section class="hero hero--svc"><div class="container shero"><div class="shero__txt"><h1>Find the missing size before launch</h1><p class="lead">I compare the old store with the new one, line by line.</p><p class="acts"><a class="btn" href="#contact">Try it with a small sample</a></p></div><div class="shero__pic"><img src="../assets/shop-1600.webp" srcset="../assets/shop-800.webp 800w, ../assets/shop-1600.webp 1600w" sizes="(min-width:60rem) 50vw, 100vw" width="1600" height="1000" alt="Hands sticking a label onto a cardboard parcel" fetchpriority="high"></div></div></section>
-<section class="facts"><div class="container"><dl><div><dt>Price</dt><dd>US$199<span>up to 100 variants</span></dd></div><div><dt>Ready</dt><dd>Date agreed first<span>once I have looked at your files</span></dd></div><div><dt>Try it first</dt><dd>A small sample checked at no cost</dd></div></dl></div></section>
-<section class="example"><div class="container"><div class="example__head"><h2>What you get back</h2><p>Most moving problems are small: a lost size, a changed code, an old price. Shoppers often find them first.</p></div>
-<div class="scroll" tabindex="0" role="region" aria-label="Example table"><table class="sheet"><caption class="visually-hidden">Shopify move checks, example data</caption>
+<section class="hero hero--svc"><div class="container shero"><div class="shero__txt"><h1>Find what went missing before your store goes live</h1><p class="lead">I compare your old store with the new Shopify store, line by line.</p><p class="acts"><a class="btn" href="#contact">Try it with a small sample</a></p></div><div class="shero__pic"><img src="../assets/shop-1600.webp" srcset="../assets/shop-800.webp 800w, ../assets/shop-1600.webp 1600w" sizes="(min-width:60rem) 50vw, 100vw" width="1600" height="1000" alt="Hands sticking a label onto a cardboard parcel" fetchpriority="high"></div></div></section>
+<section class="facts"><div class="container"><dl><div><dt>Price</dt><dd>US$199<span>up to 100 variants</span></dd></div><div><dt>Delivery</dt><dd>Date agreed before I start<span>once I have looked at your files</span></dd></div><div><dt>Try it first</dt><dd>A small sample checked at no cost</dd></div></dl></div></section>
+<section class="example"><div class="container"><div class="example__head"><h2>What you get back</h2><p>Most migration problems are small: a lost size, a changed SKU, an old price. Shoppers often find them first.</p></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Example table"><table class="sheet"><caption class="visually-hidden">Shopify migration checks, example data</caption>
 <thead><tr><th scope="col">Row</th><th scope="col">Product</th><th scope="col">Old store</th><th scope="col">Shopify</th><th scope="col">What to do</th></tr></thead>
 <tbody><tr><td>214</td><td>Trail Jacket, Navy / M</td><td>$89</td><td>$89</td><td>Nothing, it matches</td></tr>
 <tr><td>215</td><td>Trail Jacket, Navy / XL</td><td>$89</td><td>Missing</td><td>Add Navy / XL</td></tr>
 <tr><td>216</td><td>Trail Jacket, Olive / L</td><td>$94</td><td>$89</td><td>Set price to $94</td></tr>
-<tr class="held"><td>415</td><td>Wool Beanie, Grey<span class="why">Held: the old store has 2 rows with one SKU</span></td><td>$24</td><td>$24</td><td>You confirm</td></tr></tbody></table></div>
-<p class="demo__note">Example data. The yellow row is held until you confirm it. <a href="https://docs.google.com/spreadsheets/d/1ZdkuNfJnePs-B03lNHaC8DIfFHL1DMM9ftDyvTmpwLI/view">Open the example fix list</a></p></div></section>
-<section class="lists"><div class="container lists__in"><div class="lists__get"><h2>What is included</h2><ul><li>A fix list of missing sizes, colors and other options</li><li>Every SKU and price that does not match</li><li>The source row for each problem, so your team can find it</li><li>A short PDF summary</li></ul><p class="who">For web agencies moving a store from WooCommerce, Magento or BigCommerce to Shopify.</p></div><div class="lists__side"><h3>What I need from you</h3><ul><li>The product export from the old store</li><li>The product export from your Shopify test store</li><li>Your launch date</li></ul><h3>Where I stop</h3><ul><li>I do not need a store login</li><li>I do not check stock counts or edit the live store</li><li>Please leave out customer and order data</li></ul></div></div></section>
+<tr class="held"><td>415</td><td>Wool Beanie, Grey<span class="why">On hold: the old store has 2 rows with the same SKU</span></td><td>$24</td><td>$24</td><td>You confirm</td></tr></tbody></table></div>
+<p class="demo__note">Example data. The yellow row is on hold: I ask you about it instead of guessing. <a href="https://docs.google.com/spreadsheets/d/1ZdkuNfJnePs-B03lNHaC8DIfFHL1DMM9ftDyvTmpwLI/view">Open the example fix list</a></p></div></section>
+<section class="lists"><div class="container lists__in"><div class="lists__get"><h2>What is included</h2><ul><li>A fix list of missing sizes, colors and other options</li><li>Every SKU and price that does not match</li><li>The source row for each problem, so your team can find it</li><li>A short PDF summary</li></ul><p class="who">For web agencies moving a store from WooCommerce, Magento or BigCommerce to Shopify.</p></div><div class="lists__side"><h3>What I need from you</h3><ul><li>The product export from the old store</li><li>The product export from your Shopify test store</li><li>Your launch date</li><li>No customer or order data, please</li></ul><h3>What I do not do</h3><ul><li>I do not ask for a store login</li><li>I do not check stock counts</li><li>I do not edit the live store. Your team makes the fixes</li></ul></div></div></section>
 <section class="contact" id="contact"><div class="container contact__grid">
 <div><h2>Try it with a small sample</h2>
 <p class="lead">A small sample checked at no cost, so you can judge the work first.</p>
@@ -55,9 +56,9 @@
 </main>
 <footer><div class="container foot">
 <div><a class="brand" href="../"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><span>Kavrenholm</span></a><p>Run by Sagor Das in Dhaka, Bangladesh.</p><p><a href="mailto:team.kavrenholm@gmail.com">team.kavrenholm@gmail.com</a></p></div>
-<ul><li><a href="../auction-catalogs/">Auction catalogs</a></li><li><a href="../shopify-migration-checks/">Shopify move checks</a></li><li><a href="../supplier-price-files/">Supplier price files</a></li><li><a href="../insurance-certificates/">Insurance certificates</a></li></ul>
+<ul><li><a href="../auction-catalogs/">Auction catalogs</a></li><li><a href="../shopify-migration-checks/">Shopify migration checks</a></li><li><a href="../supplier-price-files/">Supplier price files</a></li><li><a href="../insurance-certificates/">Insurance certificates</a></li></ul>
 <p class="credits" data-credits>Photographs, cropped: <a href="https://commons.wikimedia.org/wiki/File:Sticking_a_label_onto_a_parcel_for_shipping.jpg">Meanwell Packaging</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>), from Wikimedia Commons.</p>
 </div></footer>
-<script src="../assets/site.js?v=4" defer></script>
+<script src="../assets/site.js?v=5" defer></script>
 </body>
 </html>

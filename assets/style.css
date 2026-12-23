@@ -69,20 +69,28 @@ h3 { font-size: var(--text-title); font-weight: 700; line-height: 1.2; }
 
 h1 + .lead, h2 + .lead { margin-top: var(--space-lg); }
 
-/* Header */
-.top, .hero, .contact, footer { background: var(--color-wine); color: var(--color-on-wine); }
-.top :focus-visible, .hero :focus-visible, .contact :focus-visible, footer :focus-visible { outline-color: var(--color-accent); }
-.top__in { display: flex; align-items: center; gap: var(--space-lg); min-height: 76px; }
-.brand { display: inline-flex; align-items: center; gap: var(--space-sm); min-height: 44px; font: 700 1.375rem/1 var(--font-display); letter-spacing: -0.015em; text-decoration: none; }
+/* Header: a paper bar that stays in view above the wine page */
+.hero, .contact, footer { background: var(--color-wine); color: var(--color-on-wine); }
+.hero :focus-visible, .contact :focus-visible, footer :focus-visible { outline-color: var(--color-accent); }
+.top { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); color: var(--color-ink); border-bottom: 1px solid var(--color-rule); }
+.top__in { display: flex; align-items: center; gap: var(--space-xl); min-height: 80px; }
+.brand { display: inline-flex; align-items: center; gap: var(--space-sm); min-height: 44px; font: 700 1.5rem/1 var(--font-display); letter-spacing: -0.015em; text-decoration: none; }
+.top .brand { color: var(--color-wine); }
 .mark { width: 34px; height: 34px; flex: none; }
-.top nav { display: flex; gap: var(--space-lg); margin-left: auto; }
-.top nav a, .top__mail { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-.top nav a:hover, .top__mail:hover, .top [aria-current] { text-decoration: underline 2px var(--color-accent); text-underline-offset: 0.4em; }
-.top__mail { font-weight: 650; }
+.top nav { display: flex; gap: var(--space-xl); margin-left: auto; }
+.top nav a { position: relative; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.top nav a::after { content: ""; position: absolute; inset: auto 0 6px; height: 3px; background: var(--color-accent); transform: scaleX(0); transform-origin: left; transition: transform var(--dur-short) var(--ease-out); }
+.top nav a:hover::after, .top nav a[aria-current]::after { transform: scaleX(1); }
+.top nav a[aria-current] { font-weight: 650; }
+.top .top__mail { min-height: 44px; background: var(--color-wine); color: var(--color-on-wine); }
+.top .top__mail:hover { background: var(--color-focus); }
+.top__menu { display: none; min-height: 44px; padding: 0 var(--space-md); border: 1px solid var(--color-wine); border-radius: var(--radius-card); background: transparent; color: var(--color-wine); font-weight: 650; cursor: pointer; }
+.top__menu:hover { background: var(--color-paper-2); }
 
 /* Home: hero with example sheets */
-.hero { padding-block: var(--space-xl) var(--space-2xl); }
-.hero__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--space-2xl); align-items: end; }
+.hero { padding-block: var(--space-2xl) var(--space-2xl); }
+.hero__head { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: end; }
+.hero__head h1 { font-size: clamp(2.5rem, 4vw + 0.75rem, 4rem); }
 .demo { margin-top: var(--space-xl); }
 .tabs { display: flex; gap: var(--space-2xs); }
 .tabs button { min-height: 44px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-card) var(--radius-card) 0 0; background: var(--color-wine-2); color: var(--color-on-wine); cursor: pointer; }
@@ -200,10 +208,19 @@ footer { border-top: 1px solid var(--color-wine-2); padding-block: var(--space-2
 .lists__side h3 + ul { margin-bottom: var(--space-xl); }
 .who { margin-top: var(--space-xl); font-weight: 600; }
 
-@media (max-width: 68rem) {
-  .top__in { flex-wrap: wrap; row-gap: 0; padding-block: var(--space-xs); }
+@media (max-width: 84rem) { .top__in, .top nav { gap: var(--space-lg); } }
+@media (max-width: 75rem) {
+  .top__in { flex-wrap: wrap; gap: 0 var(--space-sm); min-height: 68px; padding-block: var(--space-sm); }
   .top__mail { margin-left: auto; }
-  .top nav { order: 3; width: 100%; margin: 0; flex-wrap: wrap; row-gap: 0; }
+  .top__menu { order: 2; }
+  .top nav { order: 3; width: 100%; margin: var(--space-sm) 0 0; flex-direction: column; gap: 0; }
+  .top nav a { min-height: 48px; border-top: 1px solid var(--color-rule); }
+  .top nav a::after { display: none; }
+}
+/* The menu folds away only when the script can open it */
+@media (max-width: 75rem) and (scripting: enabled) {
+  .top__menu { display: block; }
+  .top nav:not(.open) { display: none; }
 }
 @media (max-width: 60rem) {
   .hero__head, .contact__grid, .about__in, .shero, .example__head, .lists__in, .foot { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
@@ -218,7 +235,7 @@ footer { border-top: 1px solid var(--color-wine-2); padding-block: var(--space-2
 @media (max-width: 40rem) {
   .hero { padding-block: var(--space-lg) var(--space-xl); }
   .hero--svc { padding-bottom: 0; }
-  .top nav { display: grid; grid-template-columns: 1fr 1fr; font-size: var(--text-sm); }
+  .top__in .brand { font-size: 1.25rem; }
   .tabs { display: grid; grid-template-columns: 1fr 1fr; }
   .tabs button { padding: 0 var(--space-xs); border-radius: 0; font-size: var(--text-sm); }
   .panel .sheet th, .panel .sheet td { padding: var(--space-sm) var(--space-xs); font-size: var(--text-sm); }
@@ -234,3 +251,5 @@ footer { border-top: 1px solid var(--color-wine-2); padding-block: var(--space-2
   .send { flex-direction: column; align-items: stretch; }
   .sum { padding: var(--space-lg); }
 }
+@media (max-width: 24rem) { .top__in .brand { font-size: 1.125rem; gap: var(--space-xs); } .top .mark { width: 26px; height: 26px; } .top .top__mail, .top__menu { padding-inline: var(--space-sm); font-size: var(--text-sm); } }
+@media (max-width: 22rem) { .top .mark { display: none; } }

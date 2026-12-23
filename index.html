@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kavrenholm: business files checked by hand</title>
-<meta name="description" content="Auction catalogs, Shopify move checks, supplier price files and insurance certificates, checked row by row by one person. Clear prices and a small sample at no cost.">
+<meta name="description" content="Auction catalogs, Shopify migration checks, supplier price files and insurance certificates, checked row by row by one person. Clear prices and a small sample at no cost.">
 <link rel="canonical" href="https://kavrenholm.cv/">
 <meta property="og:title" content="Kavrenholm: business files checked by hand">
-<meta property="og:description" content="Auction catalogs, Shopify move checks, supplier price files and insurance certificates, checked row by row by one person. Clear prices and a small sample at no cost.">
+<meta property="og:description" content="Auction catalogs, Shopify migration checks, supplier price files and insurance certificates, checked row by row by one person. Clear prices and a small sample at no cost.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kavrenholm.cv/">
 <meta property="og:image" content="https://kavrenholm.cv/assets/share.png">
@@ -18,63 +18,64 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@600..800&amp;family=Hanken+Grotesk:wght@400..700&amp;display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="container top__in">
 <a class="brand" href="./"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><span>Kavrenholm</span></a>
-<nav aria-label="Services"><a href="auction-catalogs/">Auction catalogs</a><a href="shopify-migration-checks/">Shopify move checks</a><a href="supplier-price-files/">Supplier price files</a><a href="insurance-certificates/">Insurance certificates</a></nav>
-<a class="top__mail" href="#contact">Contact</a>
+<button class="top__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav id="menu" aria-label="Services"><a href="auction-catalogs/">Auction catalogs</a><a href="shopify-migration-checks/">Shopify migration checks</a><a href="supplier-price-files/">Supplier price files</a><a href="insurance-certificates/">Insurance certificates</a></nav>
+<a class="btn top__mail" href="#contact">Contact</a>
 </div></header>
 <main id="main">
 <section class="hero"><div class="container">
-<div class="hero__head"><h1>Your messy file, checked row by row</h1><div><p class="lead">I clean up four kinds of business files, by hand.</p><p class="acts"><a class="btn" href="#contact">Send a small sample</a><a class="quiet" href="#services">See the four services</a></p></div></div>
-<div class="demo" data-tabs><div class="tabs" role="tablist" aria-label="Example files"><button role="tab" id="t0" aria-controls="p0" aria-selected="true">Auction catalogs</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Shopify move checks</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Supplier price files</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Insurance certificates</button></div>
+<div class="hero__head"><h1>Your messy file, checked row by row</h1><div><p class="lead">I check auction catalogs, Shopify migrations, supplier price files and insurance certificates by hand, and tell you what is wrong or missing.</p><p class="acts"><a class="btn" href="#contact">Send a small sample</a><a class="quiet" href="#services">See services and prices</a></p></div></div>
+<div class="demo" data-tabs><div class="tabs" role="tablist" aria-label="Example files"><button role="tab" id="t0" aria-controls="p0" aria-selected="true">Auction catalogs</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Shopify migration checks</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Supplier price files</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Insurance certificates</button></div>
 <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0"><table class="sheet"><caption class="visually-hidden">Auction catalogs, example data</caption>
 <thead><tr><th scope="col">Lot</th><th scope="col">Title</th><th scope="col">Photo files</th></tr></thead>
 <tbody><tr><td>101</td><td>2014 John Deere 5085M Tractor</td><td>101_1 to 101_3</td></tr>
 <tr><td>102</td><td>Kubota RTV-X1100C Utility Vehicle</td><td>102_1, 102_2</td></tr>
-<tr class="held"><td>103</td><td>20 ft Gooseneck Stock Trailer<span class="why">Held: make and year are not in the notes</span></td><td>103_1</td></tr>
+<tr class="held"><td>103</td><td>20 ft Gooseneck Stock Trailer<span class="why">On hold: make and year are not in the notes</span></td><td>103_1</td></tr>
 <tr><td>104</td><td>Bush Hog 2615 Batwing Mower</td><td>104_1 to 104_3</td></tr></tbody></table></div>
-<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1"><table class="sheet"><caption class="visually-hidden">Shopify move checks, example data</caption>
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1"><table class="sheet"><caption class="visually-hidden">Shopify migration checks, example data</caption>
 <thead><tr><th scope="col">Product</th><th scope="col">Old store</th><th scope="col">Shopify</th></tr></thead>
 <tbody><tr><td>Trail Jacket, Navy / M</td><td>$89</td><td>$89</td></tr>
 <tr><td>Trail Jacket, Navy / XL</td><td>$89</td><td>Missing</td></tr>
 <tr><td>Trail Jacket, Olive / L</td><td>$94</td><td>$89</td></tr>
-<tr class="held"><td>Wool Beanie, Grey<span class="why">Held: the old store has 2 rows with one SKU</span></td><td>$24</td><td>$24</td></tr></tbody></table></div>
+<tr class="held"><td>Wool Beanie, Grey<span class="why">On hold: the old store has 2 rows with the same SKU</span></td><td>$24</td><td>$24</td></tr></tbody></table></div>
 <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2"><table class="sheet"><caption class="visually-hidden">Supplier price files, example data</caption>
 <thead><tr><th scope="col">Description</th><th scope="col">Old case</th><th scope="col">New case</th></tr></thead>
 <tbody><tr><td>Multifold towels, white</td><td>$42.10</td><td>$44.90</td></tr>
 <tr><td>Can liner 40x46, 1.2 mil</td><td>$38.75</td><td>$41.20</td></tr>
-<tr class="held"><td>Can liner 40x46, 1.5 mil<span class="why">Held: the supplier left out the pack size</span></td><td>$44.00</td><td>$47.60</td></tr>
+<tr class="held"><td>Can liner 40x46, 1.5 mil<span class="why">On hold: the supplier left out the pack size</span></td><td>$44.00</td><td>$47.60</td></tr>
 <tr><td>Nitrile gloves, large</td><td>$59.00</td><td>$56.50</td></tr></tbody></table></div>
 <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3"><table class="sheet"><caption class="visually-hidden">Insurance certificates, example data</caption>
 <thead><tr><th scope="col">Vendor</th><th scope="col">Expires</th><th scope="col">Status</th></tr></thead>
 <tbody><tr><td>Example Plumbing</td><td>Sep 15, 2027</td><td>Meets your rules</td></tr>
 <tr><td>Example Roofing</td><td>Jan 9, 2027</td><td>Expiring, vendor emailed</td></tr>
-<tr class="held"><td>Example Electric<span class="why">Held: the limit is below your written rule</span></td><td>Mar 3, 2027</td><td>Your decision</td></tr>
+<tr class="held"><td>Example Electric<span class="why">On hold: the limit is below your written rule</span></td><td>Mar 3, 2027</td><td>Your decision</td></tr>
 <tr><td>Example Painting</td><td>Nov 30, 2026</td><td>Expired, vendor emailed</td></tr></tbody></table></div></div>
-<p class="demo__note">Example data. The yellow row is held until you confirm it.</p>
+<p class="demo__note">Example data. The yellow row is on hold: I ask you about it instead of guessing.</p>
 </div></section>
-<section class="services" id="services"><div class="container"><h2>Four files I can take off your desk</h2><div class="bento">
+<section class="services" id="services"><div class="container"><h2>Four kinds of files I check for you</h2><div class="bento">
 <article class="svc svc--a"><div class="svc__pic"><img src="assets/auction-1600.webp" srcset="assets/auction-800.webp 800w, assets/auction-1600.webp 1600w" sizes="(min-width:60rem) 55vw, 100vw" width="1600" height="1000" alt="Rows of old tractors lined up in a field at a farm equipment auction" loading="lazy"></div><div class="svc__txt"><h3><a href="auction-catalogs/">Auction catalogs</a></h3><p>I turn seller notes and phone photos into numbered lots your platform can import.</p><p class="svc__price">US$149, up to 30 lots</p></div></article>
-<article class="svc svc--b"><div class="svc__pic"><img src="assets/shop-1600.webp" srcset="assets/shop-800.webp 800w, assets/shop-1600.webp 1600w" sizes="(min-width:60rem) 55vw, 100vw" width="1600" height="1000" alt="Hands sticking a label onto a cardboard parcel" loading="lazy"></div><div class="svc__txt"><h3><a href="shopify-migration-checks/">Shopify move checks</a></h3><p>I compare the old store with the new one and list every size, code or price that went missing.</p><p class="svc__price">US$199, up to 100 variants</p></div></article>
-<article class="svc svc--c"><p class="sum"><span>$44.90 a case</span><span>16 packs of 250</span><strong>$0.0112 a towel</strong></p><div class="svc__txt"><h3><a href="supplier-price-files/">Supplier price files</a></h3><p>I match a new supplier price list to your items and show what each one costs now.</p><p class="svc__price">US$149, one supplier file, up to 100 rows</p></div></article>
-<article class="svc svc--d"><div class="svc__pic"><img src="assets/site-1600.webp" srcset="assets/site-800.webp 800w, assets/site-1600.webp 1600w" sizes="(min-width:60rem) 55vw, 100vw" width="1600" height="1000" alt="A carpenter in a hard hat nailing timber on a building site" loading="lazy"></div><div class="svc__txt"><h3><a href="insurance-certificates/">Insurance certificates</a></h3><p>I collect certificates from your vendors, check them against your rules and chase renewals.</p><p class="svc__price">10 certificates checked at no cost</p></div></article>
+<article class="svc svc--b"><div class="svc__pic"><img src="assets/shop-1600.webp" srcset="assets/shop-800.webp 800w, assets/shop-1600.webp 1600w" sizes="(min-width:60rem) 55vw, 100vw" width="1600" height="1000" alt="Hands sticking a label onto a cardboard parcel" loading="lazy"></div><div class="svc__txt"><h3><a href="shopify-migration-checks/">Shopify migration checks</a></h3><p>I compare your old store with the new Shopify store and list every size, SKU or price that is missing or wrong.</p><p class="svc__price">US$199, up to 100 product variants</p></div></article>
+<article class="svc svc--c"><p class="sum"><span>Example: paper towels</span><span>$44.90 a case, 16 packs of 250</span><strong>$0.0112 a towel</strong></p><div class="svc__txt"><h3><a href="supplier-price-files/">Supplier price files</a></h3><p>I match a new supplier price list to your items and show which prices went up or down.</p><p class="svc__price">US$149, one supplier file, up to 100 rows</p></div></article>
+<article class="svc svc--d"><div class="svc__pic"><img src="assets/site-1600.webp" srcset="assets/site-800.webp 800w, assets/site-1600.webp 1600w" sizes="(min-width:60rem) 55vw, 100vw" width="1600" height="1000" alt="A carpenter in a hard hat nailing timber on a building site" loading="lazy"></div><div class="svc__txt"><h3><a href="insurance-certificates/">Insurance certificates</a></h3><p>I collect certificates from your vendors, check them against your rules and chase renewals.</p><p class="svc__price">Monthly service, ask for a price</p></div></article>
 </div></div></section>
-<section class="rule"><div class="container"><h2>If I cannot confirm it, I hold it</h2><p class="lead">A wrong number looks just like a right one. So I set the row aside and ask you.</p>
-<ul class="helds"><li><span>Stock trailer</span><strong>Make and year are not in the notes</strong></li><li><span>Wool beanie</span><strong>The old store has 2 rows with one SKU</strong></li><li><span>Can liner</span><strong>The supplier left out the pack size</strong></li></ul></div></section>
+<section class="rule"><div class="container"><h2>If something is unclear, I ask you</h2><p class="lead">A wrong number looks just like a right one, so I never guess. I put the row on hold and send you the question. For example:</p>
+<ul class="helds"><li><span>Stock trailer</span><strong>Make and year are not in the notes</strong></li><li><span>Wool beanie</span><strong>The old store has 2 rows with the same SKU</strong></li><li><span>Can liner</span><strong>The supplier left out the pack size</strong></li></ul></div></section>
 <section class="compare"><div class="container"><h2>What it costs and how long it takes</h2>
-<table class="prices"><thead><tr><th scope="col">Service</th><th scope="col">Price</th><th scope="col">Ready</th><th scope="col">Try it first</th></tr></thead>
-<tbody><tr><th scope="row"><a href="auction-catalogs/">Auction catalogs</a></th><td data-l="Price"><strong>US$149</strong><span>up to 30 lots</span></td><td data-l="Ready"><strong>Within 48 hours</strong><span>after payment and all your files</span></td><td data-l="Try it first">3 lots prepared at no cost</td></tr>
-<tr><th scope="row"><a href="shopify-migration-checks/">Shopify move checks</a></th><td data-l="Price"><strong>US$199</strong><span>up to 100 variants</span></td><td data-l="Ready"><strong>Date agreed first</strong><span>once I have looked at your files</span></td><td data-l="Try it first">A small sample checked at no cost</td></tr>
-<tr><th scope="row"><a href="supplier-price-files/">Supplier price files</a></th><td data-l="Price"><strong>US$149</strong><span>one supplier file, up to 100 rows</span></td><td data-l="Ready"><strong>2 business days</strong><span>after payment and all your files</span></td><td data-l="Try it first">5 rows checked at no cost</td></tr>
-<tr><th scope="row"><a href="insurance-certificates/">Insurance certificates</a></th><td data-l="Price"><strong>Ask for a price</strong><span>tell me how many vendors you have</span></td><td data-l="Ready"><strong>Every month</strong><span>one clear report, plus reminders to vendors</span></td><td data-l="Try it first">10 certificates checked at no cost</td></tr></tbody></table>
-<p class="after">Fixed-price jobs are paid in advance. You never give me a password or access to your systems.</p></div></section>
-<section class="about"><div class="container about__in"><svg class="mark mark--big" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><div><h2>One person checks every row</h2><p>I am Sagor Das. I run Kavrenholm from Dhaka, Bangladesh, and offer these services to US companies.</p><p>I also co-run a small web agency, Golden Lining Solution. There I have built 7 client websites and 4 WordPress plugins, so I have seen where product data breaks.</p></div></div></section>
+<table class="prices"><thead><tr><th scope="col">Service</th><th scope="col">Price</th><th scope="col">Delivery</th><th scope="col">Try it first</th></tr></thead>
+<tbody><tr><th scope="row"><a href="auction-catalogs/">Auction catalogs</a></th><td data-l="Price"><strong>US$149</strong><span>up to 30 lots</span></td><td data-l="Delivery"><strong>Within 48 hours</strong><span>of receiving payment and all your files</span></td><td data-l="Try it first">3 lots prepared at no cost</td></tr>
+<tr><th scope="row"><a href="shopify-migration-checks/">Shopify migration checks</a></th><td data-l="Price"><strong>US$199</strong><span>up to 100 variants</span></td><td data-l="Delivery"><strong>Date agreed before I start</strong><span>once I have looked at your files</span></td><td data-l="Try it first">A small sample checked at no cost</td></tr>
+<tr><th scope="row"><a href="supplier-price-files/">Supplier price files</a></th><td data-l="Price"><strong>US$149</strong><span>one supplier file, up to 100 rows</span></td><td data-l="Delivery"><strong>2 business days</strong><span>after payment and all your files</span></td><td data-l="Try it first">5 rows checked at no cost</td></tr>
+<tr><th scope="row"><a href="insurance-certificates/">Insurance certificates</a></th><td data-l="Price"><strong>Ask for a price</strong><span>tell me how many vendors you have</span></td><td data-l="Delivery"><strong>Every month</strong><span>one clear report, plus reminders to vendors</span></td><td data-l="Try it first">10 certificates checked at no cost</td></tr></tbody></table>
+<p class="after">Fixed-price jobs are paid in advance. I never ask for your passwords or access to your systems.</p></div></section>
+<section class="about"><div class="container about__in"><svg class="mark mark--big" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><div><h2>One person checks every row</h2><p>I am Sagor Das. I run Kavrenholm from Dhaka, Bangladesh, and offer these services to US companies.</p><p>I also co-run a small web agency, Golden Lining Solution. There I have built client websites and custom WordPress plugins, so I have seen where product data goes wrong.</p></div></div></section>
 <section class="contact" id="contact"><div class="container contact__grid">
-<div><h2>Tell me what file you have</h2>
+<div><h2>Tell me about your file</h2>
 <p class="lead">I will reply by email with what I can do and what it costs.</p>
 <p class="mailto">Or write to <a href="mailto:team.kavrenholm@gmail.com">team.kavrenholm@gmail.com</a></p></div>
 <form action="https://script.google.com/macros/s/AKfycby2bfkrAwjBX-WqY0Xo5_46WpuVu8X7s09bck92iJ-Kbh83oSSJIknTULAirNOivJ82/exec" method="POST" data-mail="team.kavrenholm@gmail.com">
@@ -89,9 +90,9 @@
 </main>
 <footer><div class="container foot">
 <div><a class="brand" href="./"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M6 8h13v48H6zM23 30 41 8h15L38 30z"/><path class="held-bit" d="M28 34h15l18 22H46z"/></svg><span>Kavrenholm</span></a><p>Run by Sagor Das in Dhaka, Bangladesh.</p><p><a href="mailto:team.kavrenholm@gmail.com">team.kavrenholm@gmail.com</a></p></div>
-<ul><li><a href="auction-catalogs/">Auction catalogs</a></li><li><a href="shopify-migration-checks/">Shopify move checks</a></li><li><a href="supplier-price-files/">Supplier price files</a></li><li><a href="insurance-certificates/">Insurance certificates</a></li></ul>
+<ul><li><a href="auction-catalogs/">Auction catalogs</a></li><li><a href="shopify-migration-checks/">Shopify migration checks</a></li><li><a href="supplier-price-files/">Supplier price files</a></li><li><a href="insurance-certificates/">Insurance certificates</a></li></ul>
 <p class="credits" data-credits>Photographs, cropped: <a href="https://commons.wikimedia.org/wiki/File:Legard_Collection_farm_equipment_auction_VA1.jpg">Acroterion</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Sticking_a_label_onto_a_parcel_for_shipping.jpg">Meanwell Packaging</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Zimmermann_nagelt_Verschalung-20160531-RM-110839.jpg">Reinhold Möller Ermell</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>), from Wikimedia Commons.</p>
 </div></footer>
-<script src="assets/site.js?v=4" defer></script>
+<script src="assets/site.js?v=5" defer></script>
 </body>
 </html>
